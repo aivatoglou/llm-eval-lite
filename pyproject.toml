@@ -1,0 +1,11 @@
+[project]
+name = "llm-eval-lite"
+version = "0.1.0"
+description = "Lite LLM evaluation suite."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "httpx",
+    "python-dotenv>=1.2.1",
+    "pyyaml",
+]
